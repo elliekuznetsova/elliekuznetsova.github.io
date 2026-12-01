@@ -80,8 +80,8 @@
             The most important predictor was the share of named people mentioned in a tweet, followed by how many Twitter lists the user appears on,
             the number of URLs, word count, and past-tense verbs.
           </p>
-        <img style="max-width: 640px;" src="images/truthseeker-feature-cutoff.png" alt="Scatter plot of permutation importance by feature rank, with a red dashed cutoff line at 35 features where the scores level off near zero">
-        <img style="max-width: 520px;" src="images/truthseeker-feature-importance.png" alt="Bar chart of permutation importance for all 56 features, with the top 35 highlighted in green, led by PERSON_percentage, listed_count, and URLs">
+        <img style="max-width: (100%, 640px);" src="images/truthseeker-feature-cutoff.png" alt="Scatter plot of permutation importance by feature rank, with a red dashed cutoff line at 35 features where the scores level off near zero">
+        <img style="max-width: (100%, 520px);" src="images/truthseeker-feature-importance.png" alt="Bar chart of permutation importance for all 56 features, with the top 35 highlighted in green, led by PERSON_percentage, listed_count, and URLs">
 
         <h4>Results</h4>
           <p>
@@ -90,8 +90,8 @@
             The tuned 56-feature model (M3) performed best, with 70.5% accuracy and an AUC of 0.778, slightly above the original paper&rsquo;s 70.1%.
             The tuned 35-feature model (M4) reached 69.8% accuracy and an AUC of 0.774 while using 37.5% fewer features.
           </p>
-        <img style="max-width: 640px;" src="images/truthseeker-results-table.png" alt="Table comparing the original paper with models M1 to M4 on accuracy, precision, recall, F1, and AUC; tuned models M3 (0.705 accuracy) and M4 (0.698) are highlighted">
-        <img style="max-width: 640px;" src="images/truthseeker-roc.png" alt="ROC curves for the four Random Forest models, all close together with AUCs from 0.760 to 0.779, well above the random-chance diagonal">
+        <img style="max-width: (100%, 640px);" src="images/truthseeker-results-table.png" alt="Table comparing the original paper with models M1 to M4 on accuracy, precision, recall, F1, and AUC; tuned models M3 (0.705 accuracy) and M4 (0.698) are highlighted">
+        <img style="max-width: (100%, 640px);" src="images/truthseeker-roc.png" alt="ROC curves for the four Random Forest models, all close together with AUCs from 0.760 to 0.779, well above the random-chance diagonal">
 
         <h4>Conclusion</h4>
           <p>
